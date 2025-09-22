@@ -1,0 +1,27 @@
+{
+  "version": "3.93.33359.0",
+  "course_id": "6FjDtebOwu2",
+  "title": "Untitled1",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Untitled Scene"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6alXQiDyzYE",
+      "title": "RiseBlock1",
+      "scene_index": "1.1"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 1044,
+    "height": 223
+  },
+  "stage": {
+    "width": 1024,
+    "height": 180
+  }
+}
